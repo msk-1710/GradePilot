@@ -1,3 +1,6 @@
+## 🔗 Live Demo
+👉 https://msk-1710.github.io/GradePilot/
+
 # 🎓 GradePilot
 
 GradePilot is a modern academic calculator built for engineering students.
